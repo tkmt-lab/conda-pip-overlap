@@ -1,0 +1,28 @@
+{
+  "title": "conda-pip-overlap: conda and pip file comparison for unified locks",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "publication_date": "2026-12-09",
+  "creators": [
+    {
+      "name": "Takimoto, Tatsuhiko",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "Static pre-install checker and dataset for conda-lock unified v1 lockfiles where conda and pip select the same package name in one prefix. Reads a unified v1 lockfile offline to report overlapping conda/pip pairs on a given platform, and with --verify-files fetches the matched distributions to compare regular-file bytes at shared installation paths without installing. Includes observed counts and fixed-lock observations for linux-64 (conda-lock 4.1.0, micromamba 2.10.0) and a replay script for public issue examples (#540, #813). Code and tables are licensed under MIT; third-party mapping and schema files retain their respective licenses in THIRD_PARTY.txt.",
+  "license": "mit",
+  "keywords": [
+    "conda-lock",
+    "conda",
+    "pip",
+    "lockfile",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/tkmt-lab/conda-pip-overlap",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

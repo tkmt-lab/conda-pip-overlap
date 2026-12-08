@@ -1,0 +1,247 @@
+{
+  "controls": {
+    "positive": {
+      "conda": {
+        "name": "Demo_Pkg",
+        "version": "1",
+        "platform": "linux-64",
+        "category": "main",
+        "prefix": "/env/base",
+        "relative_path": "lib/python3.11/site-packages/demo/__init__.py",
+        "utf8": "one\n"
+      },
+      "pip": {
+        "name": "demo..pkg",
+        "version": "2",
+        "platform": "linux-64",
+        "category": "main",
+        "prefix": "/env/base",
+        "relative_path": "lib/python3.11/site-packages/demo/__init__.py",
+        "utf8": "two\n"
+      }
+    },
+    "cases": [
+      {
+        "id": "positive",
+        "pip_override": {},
+        "expect_name": true,
+        "expect_file": true
+      },
+      {
+        "id": "a",
+        "pip_override": {
+          "utf8": "one\n"
+        },
+        "expect_name": true,
+        "expect_file": false
+      },
+      {
+        "id": "b",
+        "pip_override": {
+          "platform": "linux-aarch64"
+        },
+        "expect_name": false,
+        "expect_file": false
+      },
+      {
+        "id": "c",
+        "pip_override": {
+          "prefix": "/env/other"
+        },
+        "expect_name": false,
+        "expect_file": false
+      }
+    ]
+  },
+  "templates": {
+    "a/base.yml": {
+      "version": 1,
+      "metadata": {
+        "channels": [],
+        "sources": [],
+        "platforms": [
+          "linux-64"
+        ],
+        "content_hash": {
+          "linux-64": "4aec6fea9cee798799aa556bb8f6ece6b79938e49e8644cc6c885ddb73690d95"
+        }
+      },
+      "package": [
+        {
+          "name": "Demo_Pkg",
+          "version": "1",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "conda",
+          "url": "https://example.invalid/linux-64/Demo_Pkg-1-0.tar.bz2",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "d98423ccc2c1b806be8ff4642c69df5b21a661fae0c6e9f59d486fc6316f4dd2",
+            "md5": "a1d259ab93bf5ecfd552f74f107eb88b"
+          }
+        },
+        {
+          "name": "demo..pkg",
+          "version": "2",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "pip",
+          "url": "https://example.invalid/demo_pkg-2-py3-none-any.whl",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "0198629759aa826b7a66ebeebbb91aeadc78d3e50c0cf396cbfe800095386a2a",
+            "md5": "40179e9b26839b28dcb6954f971473e3"
+          }
+        }
+      ]
+    },
+    "b/base.yml": {
+      "version": 1,
+      "metadata": {
+        "channels": [],
+        "sources": [],
+        "platforms": [
+          "linux-64",
+          "linux-aarch64"
+        ],
+        "content_hash": {
+          "linux-64": "4aec6fea9cee798799aa556bb8f6ece6b79938e49e8644cc6c885ddb73690d95",
+          "linux-aarch64": "4aec6fea9cee798799aa556bb8f6ece6b79938e49e8644cc6c885ddb73690d95"
+        }
+      },
+      "package": [
+        {
+          "name": "Demo_Pkg",
+          "version": "1",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "conda",
+          "url": "https://example.invalid/linux-64/Demo_Pkg-1-0.tar.bz2",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "d98423ccc2c1b806be8ff4642c69df5b21a661fae0c6e9f59d486fc6316f4dd2",
+            "md5": "a1d259ab93bf5ecfd552f74f107eb88b"
+          }
+        },
+        {
+          "name": "demo..pkg",
+          "version": "2",
+          "category": "main",
+          "platform": "linux-aarch64",
+          "manager": "pip",
+          "url": "https://example.invalid/demo_pkg-2-py3-none-any.whl",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "c05925c2ae7fe57335a65eafbb77bc739d94045613ce9aba2fd5953350da95ac",
+            "md5": "ab2e7faf653fb160e3385cf084ce98cf"
+          }
+        }
+      ]
+    },
+    "c/base.yml": {
+      "version": 1,
+      "metadata": {
+        "channels": [],
+        "sources": [],
+        "platforms": [
+          "linux-64"
+        ],
+        "content_hash": {
+          "linux-64": "4aec6fea9cee798799aa556bb8f6ece6b79938e49e8644cc6c885ddb73690d95"
+        }
+      },
+      "package": [
+        {
+          "name": "Demo_Pkg",
+          "version": "1",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "conda",
+          "url": "https://example.invalid/linux-64/Demo_Pkg-1-0.tar.bz2",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "d98423ccc2c1b806be8ff4642c69df5b21a661fae0c6e9f59d486fc6316f4dd2",
+            "md5": "a1d259ab93bf5ecfd552f74f107eb88b"
+          }
+        }
+      ]
+    },
+    "c/other.yml": {
+      "version": 1,
+      "metadata": {
+        "channels": [],
+        "sources": [],
+        "platforms": [
+          "linux-64"
+        ],
+        "content_hash": {
+          "linux-64": "4aec6fea9cee798799aa556bb8f6ece6b79938e49e8644cc6c885ddb73690d95"
+        }
+      },
+      "package": [
+        {
+          "name": "demo..pkg",
+          "version": "2",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "pip",
+          "url": "https://example.invalid/demo_pkg-2-py3-none-any.whl",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "c05925c2ae7fe57335a65eafbb77bc739d94045613ce9aba2fd5953350da95ac",
+            "md5": "ab2e7faf653fb160e3385cf084ce98cf"
+          }
+        }
+      ]
+    },
+    "positive/base.yml": {
+      "version": 1,
+      "metadata": {
+        "channels": [],
+        "sources": [],
+        "platforms": [
+          "linux-64"
+        ],
+        "content_hash": {
+          "linux-64": "4aec6fea9cee798799aa556bb8f6ece6b79938e49e8644cc6c885ddb73690d95"
+        }
+      },
+      "package": [
+        {
+          "name": "Demo_Pkg",
+          "version": "1",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "conda",
+          "url": "https://example.invalid/linux-64/Demo_Pkg-1-0.tar.bz2",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "d98423ccc2c1b806be8ff4642c69df5b21a661fae0c6e9f59d486fc6316f4dd2",
+            "md5": "a1d259ab93bf5ecfd552f74f107eb88b"
+          }
+        },
+        {
+          "name": "demo..pkg",
+          "version": "2",
+          "category": "main",
+          "platform": "linux-64",
+          "manager": "pip",
+          "url": "https://example.invalid/demo_pkg-2-py3-none-any.whl",
+          "optional": false,
+          "dependencies": {},
+          "hash": {
+            "sha256": "c05925c2ae7fe57335a65eafbb77bc739d94045613ce9aba2fd5953350da95ac",
+            "md5": "ab2e7faf653fb160e3385cf084ce98cf"
+          }
+        }
+      ]
+    }
+  }
+}

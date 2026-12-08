@@ -1,0 +1,60 @@
+[
+  {
+    "id": "names-1",
+    "scope": "初回",
+    "locks": 8,
+    "records": 297,
+    "positive_locks": null,
+    "pairs": 5,
+    "evidence": [
+      "counts.tsv"
+    ],
+    "description": "README.md#主張"
+  },
+  {
+    "id": "names-2",
+    "scope": "開示3束・全宣言可読の固有ロック",
+    "locks": 73,
+    "records": null,
+    "positive_locks": 6,
+    "pairs": 59,
+    "evidence": [
+      "counts.tsv"
+    ],
+    "description": "README.md#主張"
+  },
+  {
+    "id": "names-3",
+    "scope": "固定ロック・linux-64",
+    "locks": 10,
+    "records": null,
+    "positive_locks": null,
+    "pairs": 14,
+    "evidence": [
+      "counts.tsv",
+      "pairs.tsv"
+    ],
+    "description": "README.md#主張"
+  },
+  {
+    "id": "issue-examples",
+    "scope": "#540 本文と添付、#813 本文の linux-64",
+    "result": "各対の共通配置先にバイト差",
+    "evidence": [
+      "originals.json",
+      "verify_originals.py"
+    ],
+    "description": "README.md#主張"
+  },
+  {
+    "id": "installation",
+    "scope": "conda-lock 4.1.0・micromamba 2.10.0・linux-64・既定導入・通信と容量の条件内",
+    "measured_locks": 8,
+    "changed_locks": 7,
+    "record_attributed_pairs": 10,
+    "evidence": [
+      "pairs.tsv"
+    ],
+    "description": "README.md#主張"
+  }
+]

@@ -1,0 +1,30 @@
+name: Verify conda-pip-overlap
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: python3 -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Verify MANIFEST checksums
+        run: sha256sum -c MANIFEST
+      - name: Run unit tests
+        run: python3 -B -m unittest -v test_conda_pip_overlap
+      - name: Run synthetic positive control end-to-end
+        run: |
+          demo=$(mktemp -d)
+          python3 -B examples/make_controls.py "$demo"
+          set +e
+          out=$(python3 -B conda_pip_overlap.py "$demo/positive/base.yml" --platform linux-64 --verify-files)
+          rc=$?
+          set -e
+          test "$rc" -eq 2
+          printf '%s
+' "$out" | python3 -B -c 'import json,sys; d=json.load(sys.stdin); p=d["pairs"][0]["files"]; assert p["status"]=="different" and p["shared"]==1 and len(p["differences"])==1, p; print("synthetic control PASS:", p["status"])'

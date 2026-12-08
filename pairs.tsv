@@ -1,0 +1,16 @@
+ロックSHA-256	platform	conda名	conda版	pip名	pip版	既定の対数（この行）	既定終了値	内容比較終了値	files.status（対なしは対象外）	共通配置先	バイト相異	同名RECORD書換え	同名RECORD消失	帰属なし消失	導入観測条件
+acb223f33069ad66855eac856b3973651a794ba13883c91828dc1da2b9fab7e3	linux-64	packaging	26.3	packaging	23.2	1	2	2	different	15	14	14	0	8	条件内
+acb223f33069ad66855eac856b3973651a794ba13883c91828dc1da2b9fab7e3	linux-64	pytz	2026.5	pytz	2023.4	1	2	2	different	609	94	94	0	1	条件内
+da0ee47314a6a386cc8255969e8abd00dbc0245969dd5891ca804ee797c2d3f6	linux-64					0	0	0	対なし						容量停止
+d683119732601b6e88aef6fe6eb93fee3f8c88409490da442740054b4a04eb20	linux-64	tzdata	2026c	tzdata	2026.4	1	2	2	disjoint	0	0	0	0	0	条件内
+170ff088ba90468b2a6044a7742a5408522f7638e570237dcff5d23b57c0862e	linux-64	setuptools	82.0.1	setuptools	81.0.0	1	2	2	different	432	27	15	0	7	条件内・1回観測
+aa0a49e8da61a580dc65ddb469babe0606ec5b93282f62a89dedb99fbc4b5bd1	linux-64	numpy	2.5.1	numpy	2.4.6	1	2	2	different	884	410	412	0	20	条件内
+102fc81da88d2fd8cc31ffcf0c155d4965c2deb6a15f4a1d6b3357577386166e	linux-64	tinycss2	1.5.1	tinycss2	1.4.0	1	2	2	different	9	6	6	0	1	条件内
+f2c9301d3fe47559ad1d429e66ec0c14b5c4af9808c3ac09d8c2b05552dd4f08	linux-64	pillow	12.0.0	pillow	10.4.0	1	2	2	different	109	98	98	0	4	条件外・参考
+f2c9301d3fe47559ad1d429e66ec0c14b5c4af9808c3ac09d8c2b05552dd4f08	linux-64	scikit-learn	1.5.2	scikit-learn	1.7.2	1	2	2	different	873	583	583	0	10	条件外・参考
+f2c9301d3fe47559ad1d429e66ec0c14b5c4af9808c3ac09d8c2b05552dd4f08	linux-64	tinycss2	1.5.1	tinycss2	1.4.0	1	2	2	different	9	6	6	0	1	条件外・参考
+e86af2e2ff71580eacf6d65ff428e912fc01e6f386236356f5a57b25b3f1d645	linux-64	scikit-learn	1.7.2	scikit-learn	1.5.2	1	2	2	different	873	583	583	0	78	条件内
+e86af2e2ff71580eacf6d65ff428e912fc01e6f386236356f5a57b25b3f1d645	linux-64	tinycss2	1.5.1	tinycss2	1.4.0	1	2	2	different	9	6	6	0	1	条件内
+183727de03292c31f0e3e0be7c15c6ce162b7501834394757e6fdce3e19f27a5	linux-64	altair	5.5.0	altair	4.2.2	1	2	2	different	23	23	23	0	28	条件内
+183727de03292c31f0e3e0be7c15c6ce162b7501834394757e6fdce3e19f27a5	linux-64	tinycss2	1.5.1	tinycss2	1.4.0	1	2	2	different	9	6	6	0	1	条件内
+51e13baff395029bb2dc5d09767daf35572987de2ab929499e8d2542b46b0482	linux-64	tinycss2	1.5.1	tinycss2	1.4.0	1	2	2	different	9	6	6	0	1	条件内

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version."
+type: software
+title: "conda-pip-overlap: conda and pip file comparison for unified locks"
+version: 0.1.0
+authors:
+  - family-names: Takimoto
+    given-names: Tatsuhiko
+date-released: "2026-12-09"
+# doi:

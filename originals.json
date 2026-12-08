@@ -1,0 +1,77 @@
+[
+  {
+    "name": "onnx",
+    "issue_api": "https://api.github.com/repos/conda/conda-lock/issues/540",
+    "attachment": null,
+    "lock_sha256": "dece3a1c061f95d38aa1c3a7199f6000314a05612ce47d848078a3b32d52b004",
+    "conda": {
+      "name": "onnx",
+      "version": "1.13.1"
+    },
+    "pip": {
+      "name": "onnx",
+      "version": "1.14.1"
+    },
+    "shared": 5630,
+    "different": 733,
+    "witness": {
+      "path": "lib/python3.10/site-packages/onnx/__init__.py",
+      "conda_sha256": "69b65aa4a9f75dfac4b7d4689af5a76eea6780d6ee91cafa556309b44a077c3b",
+      "pip_sha256": "55cc0c52c4b47a440f84109e766288278a8aabb127dcf742ca4155ac9805427e"
+    },
+    "archive_sha256": {
+      "conda": "978c866a8c6d71e452c310c6d3658f0228eb10c0649bb239e82895345c7adca1",
+      "pip": "921ad325b17484698d9d65978e123b1f351328ea50de6f84f25d09d5c7dde361"
+    }
+  },
+  {
+    "name": "torch",
+    "issue_api": "https://api.github.com/repos/conda/conda-lock/issues/comments/1835748368",
+    "attachment": "https://github.com/conda/conda-lock/files/13523316/conda-lock.txt",
+    "lock_sha256": "873a0d82a322ba4b06e06d1984f0017bf15b1ec7e9edc3b2e926d8bfb87b8201",
+    "conda": {
+      "name": "pytorch",
+      "version": "2.0.1"
+    },
+    "pip": {
+      "name": "torch",
+      "version": "2.1.1"
+    },
+    "shared": 9595,
+    "different": 1864,
+    "witness": {
+      "path": "lib/python3.11/site-packages/torch/__init__.py",
+      "conda_sha256": "be7f19f2307934b62f45b7c15fa21836219b30018ac4b12911a3820c59fb7e1e",
+      "pip_sha256": "7261130fcc9dae49bb38843604ae2d0cab8d6b7277eb57b5dbc1559e35e34be1"
+    },
+    "archive_sha256": {
+      "conda": "ea7402cb3cbe8b3580bf54583bf556afb19cf0987f5f5ce13e15ef913ba25c52",
+      "pip": "98fea993639b0bb432dfceb7b538f07c0f1c33386d63f635219f49254968c80f"
+    }
+  },
+  {
+    "name": "requests",
+    "issue_api": "https://api.github.com/repos/conda/conda-lock/issues/813",
+    "attachment": null,
+    "lock_sha256": "a9812d573c89aaf01f8cf09a0e31ba809879af6be7c8a40172a04a261e05a96a",
+    "conda": {
+      "name": "requests",
+      "version": "2.31.0"
+    },
+    "pip": {
+      "name": "requests",
+      "version": "2.32.4"
+    },
+    "shared": 18,
+    "different": 13,
+    "witness": {
+      "path": "lib/python3.13/site-packages/requests/__init__.py",
+      "conda_sha256": "2ef98a863233f261da297b610b632fe72919d5df76be8c9fde826977e56e0228",
+      "pip_sha256": "e3168011198f0c804fb1ad8fb23a54f6bd3aca8a0afb69992874d90215915adb"
+    },
+    "archive_sha256": {
+      "conda": "9f629d6fd3c8ac5f2a198639fe7af87c4db2ac9235279164bfe0fcb49d8c4bad",
+      "pip": "27babd3cda2a6d50b30443204ee89830707d396671944c998b5975b031ac2b2c"
+    }
+  }
+]
