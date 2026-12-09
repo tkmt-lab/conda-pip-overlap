@@ -26,5 +26,4 @@ jobs:
           rc=$?
           set -e
           test "$rc" -eq 2
-          printf '%s
-' "$out" | python3 -B -c 'import json,sys; d=json.load(sys.stdin); p=d["pairs"][0]["files"]; assert p["status"]=="different" and p["shared"]==1 and len(p["differences"])==1, p; print("synthetic control PASS:", p["status"])'
+          printf '%s\n' "$out" | python3 -B -c 'import json,sys; d=json.load(sys.stdin); p=d["pairs"][0]["files"]; assert p["status"]=="different" and p["shared"]==1 and len(p["differences"])==1, p; print("synthetic control PASS:", p["status"])'
